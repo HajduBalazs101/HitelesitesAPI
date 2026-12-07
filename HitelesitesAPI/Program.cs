@@ -5,7 +5,8 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddDbContext<HitelesitContext>(options => {
-    string connStr = builder.Configuration.GetConnectionString("HitelesitConnection"); options.UseMySQL(connStr);
+    string connStr = builder.Configuration.GetConnectionString("HitelesitConnection");
+    options.UseMySQL(connStr);
 });
 
 

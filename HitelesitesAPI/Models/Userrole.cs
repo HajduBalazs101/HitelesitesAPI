@@ -11,7 +11,7 @@ public partial class Userrole
 
     public DateTime Kezdet { get; set; }
 
-    public virtual Role? Role { get; set; } = null!;
+    public virtual Role Role { get; set; } = null!;
 
-    public virtual User? User { get; set; } = null!;
+    public virtual User User { get; set; } = null!;
 }
