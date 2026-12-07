@@ -18,7 +18,7 @@ namespace HitelesitesAPI.Controllers
             _context = context;
         }
 
-        [Authorize(Roles = "Admin")]
+        [Authorize(Roles = "admin")]
         [HttpGet("GetAll")]
         public IActionResult GetAll()
         {
